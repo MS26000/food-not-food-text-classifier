@@ -2,6 +2,8 @@ import gradio as gr
 from typing import Dict
 from transformers import pipeline
 
+import utils.transport
+import utils.session
 # Load pipeline globally once on CPU to avoid ZeroGPU checks and startup hangs
 food_not_food_pipeline = pipeline(
     task="text-classification", 

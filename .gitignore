@@ -12,7 +12,6 @@ __pycache__/
 .cache/
 
 # Environments and secrets
-.env
 venv/
 .venv/
 *.token
@@ -22,4 +21,5 @@ flagged/
 wandb/
 .DS_Store
 Thumbs.db
-.vscode/
+config.bat
+node_modules
